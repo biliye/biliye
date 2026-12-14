@@ -13,7 +13,7 @@
 ## 做点东西，写点东西。
 
 - [鲸语茶室](https://biliye.cn/work/parlor)　想上桌打牌，或者坐下听个故事，都可以来茶室。
-- [Ego 浏览器](https://github.com/biliye/cortico-world-ego)　给她们开扇窗，一起逛网页、看图、看视频。
+- [Ego 桥接扩展](https://github.com/biliye/cortico-world-ego)　我做了个 World 扩展，把 [Ego Lite 浏览器](https://github.com/citrolabs/ego-lite) 接到 Cortico 和 Coopanion 上，让她们也能逛网页、看图、看视频。
 - [离野的记事本](https://biliye.cn/)　记下折腾的过程，偶尔把生活里的小事画成[三格漫画](https://biliye.cn/notes)。
 
 <details>
